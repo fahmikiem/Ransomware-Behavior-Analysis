@@ -2,12 +2,12 @@
 
 **Final Year Project | Bachelor of Computer Science (Cyber Security) (Hons.), Universiti Tenaga Nasional (UNITEN)**
 
-## 📌 Project Overview
+## Project Overview
 Traditional signature-based defenses struggle to detect polymorphic and obfuscated ransomware variants. This research investigates the behavioral patterns of two high-impact ransomware families—**CryptoLocker** (asymmetric C2-dependent) and **WannaCry** (worm-like self-propagating)—through hybrid reverse engineering (static and dynamic analysis) in an isolated virtual environment. Validated by academic and industry experts, the findings were synthesized into **Framework 2.0**, a parallel behavioral detection architecture powered by a **Centralized Correlation Engine** to intercept ransomware at critical pre-encryption choke points while minimizing false positives.
 
 ---
 
-## 🛠️ Analysis Environment & Instrumentation Tools
+## Analysis Environment & Instrumentation Tools
 - **Virtualization & Isolation:** Oracle VM VirtualBox (Windows 7 Victim VM & Kali Linux Analysis Server on an isolated Host-Only network)
 - **Static Analysis (Pre-Execution):** Detect It Easy (DIE v3.21), PEStudio (v9.61), GNU Strings
 - **Dynamic & Behavioral Monitoring:** Process Monitor (Procmon), Process Hacker, RegShot
@@ -15,7 +15,7 @@ Traditional signature-based defenses struggle to detect polymorphic and obfuscat
 
 ---
 
-## 🔍 Methodology & Key Findings
+## Methodology & Key Findings
 
 ### 1. Static Artifact Extraction
 - **CryptoLocker:** Identified as a .NET (C#) binary packed with **Confuser 1.9.0.0** (entropy `6.97`–`6.99`) masquerading as `Microsoft Windows Auto Update.exe` with `requireAdministrator` privileges. Static string extraction returned null due to code obfuscation.
@@ -35,7 +35,7 @@ Traditional signature-based defenses struggle to detect polymorphic and obfuscat
 
 ---
 
-## 📂 Repository Contents
+## Repository Contents
 - `Report_FYP_FAHMI_CS01084282.pdf` – Complete Final Year Project thesis, empirical logs, framework architecture, and expert evaluation results
 - `Slides Presentation FYP_Degree_Fahmi.pdf` – Final defense presentation deck summarizing methodology, lab findings, and Framework 2.0
 
