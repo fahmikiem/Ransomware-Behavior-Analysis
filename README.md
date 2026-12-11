@@ -34,10 +34,8 @@ This project investigates the behavioral patterns of notorious ransomware famili
 ---
 
 ## 📂 Repository Contents
-- `FYP_Report_Ransomware_Behavior_Analysis.pdf` – Full thesis / technical documentation *(update filename after upload)*
-- `Presentation_Slides.pdf` – Final defense presentation deck *(optional)*
-- `screenshots/` – Static analysis, sandbox execution, Wireshark captures, and framework architecture diagrams
-
+- `Report_FYP_FAHMI_CS01084282.pdf` – Full Final Year Project technical report and behavioral analysis documentation
+- `Slides Presentation FYP_Degree_Fahmi.pdf` – Final defense presentation slides and defensive correlation framework overview
 ---
 
 ## ⚠️ Disclaimer
